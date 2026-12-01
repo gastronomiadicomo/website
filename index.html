@@ -1,30 +1,46 @@
 <!DOCTYPE HTML>
 <html lang="it">
+
 <head>
     <title>Gastronomia di Como</title>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-    <meta name="description" content="Gastronomia e ristorante a Como. Gastronomia di Como, tradizione, qualità e cucina italiana." />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <link rel="stylesheet" href="assets/css/noscript.css" />
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+
+    <meta name="description" content="Gastronomia di Como. Cucina italiana, gastronomia e ristorante nel centro di Como.">
+
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/noscript.css">
 
     <style>
-        /* Pulsanti speciali */
+
+        /* LOGO */
+
+        .main-logo {
+            display: block;
+            width: 100%;
+            max-width: 850px;
+            height: auto;
+            margin: 0 auto 20px auto;
+        }
+
+
+        /* PULSANTI FESTIVITÀ */
+
         .holiday-buttons {
-            margin-bottom: 25px;
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
             gap: 12px;
+            margin: 20px 0;
         }
 
         .holiday-buttons a {
-            text-decoration: none;
+            display: inline-block;
             border: 1px solid rgba(255,255,255,0.5);
-            padding: 8px 20px;
-            border-radius: 30px;
-            font-size: 0.9em;
-            letter-spacing: 1px;
+            border-radius: 40px;
+            padding: 10px 22px;
+            text-decoration: none;
             transition: 0.3s;
         }
 
@@ -32,19 +48,20 @@
             background: rgba(255,255,255,0.15);
         }
 
-        /* PDF menu */
-        .menu-pdf {
-            width: 100%;
-            height: 700px;
-            border: 1px solid rgba(255,255,255,0.2);
-            margin-top: 20px;
+
+        /* NAVIGAZIONE OVALE */
+
+        #header nav ul {
+            list-style: none;
         }
 
-        .pdf-link {
-            margin-top: 15px;
+        #header nav ul li a {
+            border-radius: 40px !important;
         }
 
-        /* Galleria */
+
+        /* GALLERIA */
+
         .gallery {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -54,41 +71,46 @@
 
         .gallery img {
             width: 100%;
-            height: 220px;
+            height: 230px;
             object-fit: cover;
-            border-radius: 5px;
+            border-radius: 8px;
         }
 
-        @media screen and (max-width: 600px) {
-            .gallery {
-                grid-template-columns: 1fr;
-            }
 
-            .gallery img {
-                height: auto;
-            }
+        /* PDF MENU */
 
-            .menu-pdf {
-                height: 500px;
-            }
+        .menu-pdf {
+            width: 100%;
+            height: 700px;
+            border: none;
+            margin-top: 20px;
         }
 
-        /* WhatsApp */
+
+        /* WHATSAPP */
+
         .whatsapp-button {
             display: inline-block;
             margin-top: 20px;
             padding: 10px 25px;
             border: 1px solid white;
-            border-radius: 30px;
+            border-radius: 40px;
             text-decoration: none;
         }
 
-        /* Pulsanti festività */
-        #header .holiday-buttons {
-            margin-bottom: 20px;
+
+        /* MAPPA */
+
+        .map-container {
+            width: 100%;
+            margin-top: 20px;
+            border-radius: 10px;
+            overflow: hidden;
         }
 
-        /* Neve */
+
+        /* NEVE */
+
         #snow-container {
             position: fixed;
             inset: 0;
@@ -101,7 +123,7 @@
             position: absolute;
             top: -10px;
             color: white;
-            opacity: 0.85;
+            opacity: 0.8;
             user-select: none;
             animation-name: snowfall;
             animation-timing-function: linear;
@@ -109,76 +131,148 @@
         }
 
         @keyframes snowfall {
+
             0% {
                 transform: translateY(-10vh) translateX(0);
             }
+
             100% {
                 transform: translateY(110vh) translateX(50px);
             }
+
         }
 
-        /* Correzione pulsanti navigazione */
-        #header nav ul {
-            list-style: none;
+
+        /* MOBILE */
+
+        @media screen and (max-width: 600px) {
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery img {
+                height: auto;
+            }
+
+            .menu-pdf {
+                height: 500px;
+            }
+
+            .main-logo {
+                max-width: 100%;
+            }
+
         }
 
-        /* Immagini */
-        article img {
-            max-width: 100%;
-        }
     </style>
+
 </head>
+
 
 <body class="is-preload">
 
+
     <!-- NEVE -->
+
     <div id="snow-container"></div>
 
+
     <!-- WRAPPER -->
+
     <div id="wrapper">
 
+
         <!-- HEADER -->
+
         <header id="header">
 
+
+            <!-- LOGO -->
+
             <div class="content">
+
                 <div class="inner">
-                    <h1>Gastronomia di Como</h1>
+
+                    <img
+                        src="images/logo-gastronomia-como.png"
+                        alt="Gastronomia Como"
+                        class="main-logo">
+
                     <p>
                         Tradizione, qualità e passione.<br>
-                        Un luogo dove riscoprire i sapori della cucina italiana.
+                        Nel cuore di Como.
                     </p>
+
                 </div>
+
             </div>
 
-            <!-- PULSANTI FESTIVITÀ -->
+
+            <!-- FESTIVITÀ -->
+
             <div class="holiday-buttons">
-                <a href="#natale">🎄 Natale</a>
-                <a href="#capodanno">✨ Capodanno 2027</a>
+
+                <a href="#natale">
+                    🎄 Natale 2026
+                </a>
+
+                <a href="#capodanno">
+                    ✨ Capodanno 2027
+                </a>
+
             </div>
+
 
             <!-- NAVIGAZIONE -->
+
             <nav>
+
                 <ul>
-                    <li><a href="#chi-siamo">Chi siamo</a></li>
-                    <li><a href="#gastronomia">Gastronomia</a></li>
-                    <li><a href="#ristorante">Ristorante</a></li>
-                    <li><a href="#info">Info</a></li>
-                    <li><a href="#dove">Dove siamo</a></li>
+
+                    <li>
+                        <a href="#chi-siamo">Chi siamo</a>
+                    </li>
+
+                    <li>
+                        <a href="#gastronomia">Gastronomia</a>
+                    </li>
+
+                    <li>
+                        <a href="#ristorante">Ristorante</a>
+                    </li>
+
+                    <li>
+                        <a href="#info">Info</a>
+                    </li>
+
+                    <li>
+                        <a href="#dove">Dove siamo</a>
+                    </li>
+
                 </ul>
+
             </nav>
+
 
         </header>
 
+
+
         <!-- MAIN -->
+
         <div id="main">
 
+
             <!-- CHI SIAMO -->
+
             <article id="chi-siamo">
+
                 <h2 class="major">Chi siamo</h2>
 
                 <p>
-                    Gastronomia di Como nasce dalla passione per la cucina,
-                    i sapori autentici e la tradizione italiana.
+                    Gastronomia di Como nasce dalla passione per
+                    la cucina, i sapori autentici e la tradizione italiana.
                 </p>
 
                 <p>
@@ -190,10 +284,15 @@
                     La nostra storia continua con la stessa passione,
                     nel cuore di Como.
                 </p>
+
             </article>
 
+
+
             <!-- GASTRONOMIA -->
+
             <article id="gastronomia">
+
                 <h2 class="major">Gastronomia</h2>
 
                 <p>
@@ -206,17 +305,32 @@
                     antipasti, primi e secondi.
                 </p>
 
+
+                <!-- FOTO GASTRONOMIA -->
+
                 <div class="gallery">
-                    <img src="images/gastronomia1.jpg" alt="Gastronomia">
+
+                    <img src="images/gastronomia1.jpg" alt="Gastronomia di Como">
+
                     <img src="images/gastronomia2.jpg" alt="Specialità gastronomiche">
+
                     <img src="images/gastronomia3.jpg" alt="Piatti preparati">
-                    <img src="images/gastronomia4.jpg" alt="Cucina italiana">
-                    <img src="images/gastronomia5.jpg" alt="Prodotti gastronomici">
+
+                    <img src="images/gastronomia4.jpg" alt="Prodotti gastronomici">
+
+                    <img src="images/gastronomia5.jpg" alt="Gastronomia">
+
                 </div>
+
+
             </article>
 
+
+
             <!-- RISTORANTE -->
+
             <article id="ristorante">
+
                 <h2 class="major">Ristorante</h2>
 
                 <p>
@@ -229,11 +343,15 @@
                     della cucina tradizionale italiana.
                 </p>
 
+
+                <!-- MENU -->
+
                 <h3>Menù del giorno</h3>
 
                 <p>
                     Consulta il menù aggiornato.
                 </p>
+
 
                 <iframe
                     class="menu-pdf"
@@ -241,31 +359,58 @@
                     title="Menù del giorno">
                 </iframe>
 
-                <p class="pdf-link">
-                    <a href="menu-del-giorno/menu%20del%20giorno.pdf"
-                       target="_blank">
-                        📄 Apri il menù in una nuova finestra
+
+                <p>
+
+                    <a
+                        href="menu-del-giorno/menu%20del%20giorno.pdf"
+                        target="_blank">
+
+                        📄 Apri il menù
+
                     </a>
+
                 </p>
 
+
+                <!-- FOTO RISTORANTE -->
+
                 <div class="gallery">
+
                     <img src="images/ristorante1.jpg" alt="Ristorante">
+
                     <img src="images/ristorante2.jpg" alt="Sala ristorante">
-                    <img src="images/ristorante3.jpg" alt="Piatti del ristorante">
-                    <img src="images/ristorante4.jpg" alt="Cucina">
-                    <img src="images/ristorante5.jpg" alt="Ristorante">
+
+                    <img src="images/ristorante3.jpg" alt="Centro di Como">
+
+                    <img src="images/ristorante4.jpg" alt="Cucina italiana">
+
+                    <img src="images/ristorante5.jpg" alt="Como">
+
                 </div>
 
-                <a class="whatsapp-button"
-                   href="https://wa.me/393318382271"
-                   target="_blank">
+
+                <!-- WHATSAPP -->
+
+                <a
+                    class="whatsapp-button"
+                    href="https://wa.me/393318382271"
+                    target="_blank">
+
                     Prenota su WhatsApp
+
                 </a>
+
+
             </article>
 
+
+
             <!-- NATALE -->
+
             <article id="natale">
-                <h2 class="major">🎄 Natale</h2>
+
+                <h2 class="major">🎄 Natale 2026</h2>
 
                 <p>
                     Il Natale è il momento di stare insieme
@@ -273,22 +418,33 @@
                 </p>
 
                 <p>
-                    Scopri le nostre proposte per il pranzo natalizio.
+                    Scopri le nostre proposte per il Natale.
                 </p>
 
                 <p>
-                    <strong>Menù natalizio in arrivo.</strong>
+                    <strong>
+                        Menù natalizio in arrivo.
+                    </strong>
                 </p>
 
-                <a class="whatsapp-button"
-                   href="https://wa.me/393318382271"
-                   target="_blank">
+
+                <a
+                    class="whatsapp-button"
+                    href="https://wa.me/393318382271"
+                    target="_blank">
+
                     Contattaci su WhatsApp
+
                 </a>
+
             </article>
 
+
+
             <!-- CAPODANNO -->
+
             <article id="capodanno">
+
                 <h2 class="major">✨ Capodanno 2027</h2>
 
                 <p>
@@ -297,88 +453,228 @@
                 </p>
 
                 <p>
-                    <strong>Menù Capodanno 2027 in arrivo.</strong>
+                    <strong>
+                        Menù Capodanno 2027 in arrivo.
+                    </strong>
                 </p>
 
-                <a class="whatsapp-button"
-                   href="https://wa.me/393318382271"
-                   target="_blank">
+
+                <a
+                    class="whatsapp-button"
+                    href="https://wa.me/393318382271"
+                    target="_blank">
+
                     Contattaci su WhatsApp
+
                 </a>
+
             </article>
+
+
 
             <!-- INFO -->
+
             <article id="info">
-                <h2 class="major">Info</h2>
+
+                <h2 class="major">Info e contatti</h2>
+
 
                 <p>
-                    Per informazioni, prenotazioni e richieste
-                    puoi contattarci direttamente.
-                </p>
 
-                <p>
-                    WhatsApp:
-                    <a href="https://wa.me/393318382271" target="_blank">
-                        331 838 2271
+                    📞 <strong>Telefono fisso</strong><br>
+
+                    <a href="tel:+39031263388">
+                        031 263388
                     </a>
+
                 </p>
+
+
+                <p>
+
+                    💬 <strong>WhatsApp</strong><br>
+
+                    <a
+                        href="https://wa.me/393318382271"
+                        target="_blank">
+
+                        331 838 2271
+
+                    </a>
+
+                </p>
+
+
+                <p>
+
+                    ✉️ <strong>Email</strong><br>
+
+                    <a href="mailto:gastronomiadicomo@gmail.com">
+
+                        gastronomiadicomo@gmail.com
+
+                    </a>
+
+                </p>
+
+
+                <p>
+
+                    📍 <strong>Indirizzo</strong><br>
+
+                    Via Cesare Cantù 9, Como
+
+                </p>
+
+
+                <a
+                    class="whatsapp-button"
+                    href="https://wa.me/393318382271"
+                    target="_blank">
+
+                    Contattaci su WhatsApp
+
+                </a>
+
+
             </article>
+
+
 
             <!-- DOVE SIAMO -->
+
             <article id="dove">
+
                 <h2 class="major">Dove siamo</h2>
 
-                <p>
-                    Ci trovi a Como.
-                </p>
 
                 <p>
-                    Per raggiungerci e per indicazioni
-                    puoi contattarci direttamente.
+
+                    <strong>Gastronomia di Como</strong><br>
+
+                    Via Cesare Cantù 9<br>
+
+                    Como, Italia
+
                 </p>
+
+
+                <p>
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=Via+Cesare+Cant%C3%B9+9+Como"
+                        target="_blank">
+
+                        📍 Apri Google Maps
+
+                    </a>
+
+                </p>
+
+
+                <div class="map-container">
+
+                    <iframe
+
+                        src="https://maps.google.com/maps?q=Via%20Cesare%20Cant%C3%B9%209%20Como&t=&z=16&ie=UTF8&iwloc=&output=embed"
+
+                        width="100%"
+
+                        height="400"
+
+                        style="border:0"
+
+                        loading="lazy"
+
+                        allowfullscreen>
+
+                    </iframe>
+
+                </div>
+
+
             </article>
+
 
         </div>
 
+
+
         <!-- FOOTER -->
+
         <footer id="footer">
+
             <p class="copyright">
-                &copy; Gastronomia di Como.
+
+                &copy; Gastronomia di Como
+
             </p>
+
         </footer>
+
 
     </div>
 
-    <!-- BG -->
+
+
+    <!-- BACKGROUND -->
+
     <div id="bg"></div>
 
-    <!-- SCRIPT TEMPLATE -->
+
+
+    <!-- SCRIPT DIMENSION -->
+
     <script src="assets/js/jquery.min.js"></script>
+
     <script src="assets/js/browser.min.js"></script>
+
     <script src="assets/js/breakpoints.min.js"></script>
+
     <script src="assets/js/util.js"></script>
+
     <script src="assets/js/main.js"></script>
 
+
+
     <!-- NEVE -->
+
     <script>
+
         (function() {
+
             const container = document.getElementById('snow-container');
+
             const total = 70;
 
+
             for (let i = 0; i < total; i++) {
+
                 const snow = document.createElement('div');
+
                 snow.className = 'snowflake';
+
                 snow.innerHTML = '❄';
 
+
                 snow.style.left = Math.random() * 100 + '%';
+
                 snow.style.fontSize = (Math.random() * 12 + 8) + 'px';
+
                 snow.style.animationDuration = (Math.random() * 8 + 5) + 's';
+
                 snow.style.animationDelay = (Math.random() * 10) + 's';
 
+
                 container.appendChild(snow);
+
             }
+
         })();
+
     </script>
 
+
 </body>
+
 </html>
